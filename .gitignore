@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.blend
+*.blend1
+*.log
+*.zip
+*.bundle
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+playwright-report/
+test-results/

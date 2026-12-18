@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Plate Studio • Bracket placement</title><link rel="stylesheet" href="nesting.css">
+<link rel="stylesheet" href="../suite.css">
+<div class="suite" role="navigation" aria-label="Plate Studio demos"><a href="../index.html">01 Viewer</a><a href="remnant.html">02 Remnant</a><a aria-current="page" href="nesting.html">03 Nesting</a><a href="drawing.html">04 Drawing</a></div>
+<header>PLATE STUDIO &nbsp; / &nbsp; 03 &nbsp; / &nbsp; DEVELOPMENT PREVIEW</header><h1>Will the bracket fit?</h1>
+<p>Drag the green bracket or adjust the sliders. Amber shows where the bracket crosses the opening. The white cross marks the pivot.</p>
+<canvas aria-label="Top view of the sample plate and bracket"></canvas>
+<h2 aria-live="polite"></h2>
+<section><label>Rotation <output></output><input type="range" min="0" max="360" value="0"></label><label>Pivot X <output></output><input type="range" min="3200" max="4900" step="10" value="3700"></label><label>Pivot Y <output></output><input type="range" min="750" max="1750" step="10" value="750"></label></section>
+<button id="turn">Turn 90°</button><button id="demo">Show four-part layout</button><button id="reset">Reset</button>
+<p>Example plate PL-2026-001 · 6,000 × 2,500 mm · Opening Ø 600 mm<br>Coordinates in millimetres from the original upper-left corner. The sliders keep the bracket within the plate and away from the notch. The gap refers only to the circular opening. The four-part layout is a fixed example. Editing returns to the single bracket.</p>
+
+<script src="../model.js"></script>
+<script src="canvas.js"></script>
+<script src="nesting.js"></script>
+</html>

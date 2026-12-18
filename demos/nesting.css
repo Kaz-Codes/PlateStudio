@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{max-width:1080px;background:#101512;color:#e8f0eb;margin:0 auto;padding:3vw;font:17px 'Segoe UI',sans-serif}
+header,output{font:16px Consolas,monospace;color:#35d995}
+h1{font-size:clamp(28px,5vw,54px);margin:.4em 0}
+p{color:#b1c2b9;line-height:1.5}
+canvas{width:100%;display:block;touch-action:none;cursor:move}
+section{display:flex;gap:22px;flex-wrap:wrap;padding:20px;background:#19221d}
+label{flex:1;min-width:170px}
+input{display:block;width:100%;accent-color:#35d995}
+output{float:right}
+button{color:white;background:#22332c;border:1px solid #42554a;border-radius:6px;padding:12px;font-size:16px;cursor:pointer;margin:10px 6px 0 0}
+button:hover,#turn{background:#35d995;color:#101512}
+h2{font-size:23px}

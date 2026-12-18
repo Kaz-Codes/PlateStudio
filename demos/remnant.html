@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plate Studio | Remnant calculator</title>
+<link rel="stylesheet" href="remnant.css">
+<link rel="stylesheet" href="../suite.css">
+<div class="suite" role="navigation" aria-label="Plate Studio demos"><a href="../index.html">01 Viewer</a><a aria-current="page" href="remnant.html">02 Remnant</a><a href="nesting.html">03 Nesting</a><a href="drawing.html">04 Drawing</a></div>
+<header>PLATE DEVELOPMENT PROJECT &nbsp; / &nbsp; INTERACTIVE EXAMPLE</header><h1>How much steel remains?</h1>
+<p>PL-2026-001 &nbsp; · &nbsp; S355JR &nbsp; · &nbsp; 6,000 × 2,500 × 20 mm</p>
+<canvas aria-label="Plate with a rectangular corner notch and circular opening"></canvas>
+<form><label>Notch length · mm<input type="range" min="0" max="3000" step="50" value="1200"><output></output></label><label>Notch depth · mm<input type="range" min="0" max="2000" step="50" value="800"><output></output></label><label>Hole diameter · mm<input type="range" min="0" max="2000" step="50" value="600"><output></output></label></form>
+<p id="math"></p><strong aria-live="polite"></strong><p><button>Reset example</button></p><p>Illustrative plan area only. The hole centre is fixed at (4,200, 1,250) mm from the original top-left corner. The controls keep the cutouts separate. A part also needs a suitable position and clearance.</p>
+
+<script src="../model.js"></script>
+<script src="canvas.js"></script>
+<script src="remnant.js"></script>
+</html>

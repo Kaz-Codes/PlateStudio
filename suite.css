@@ -1,0 +1,4 @@
+.suite{display:flex;align-items:center;gap:5px;flex-wrap:wrap;padding:5px 10px;background:#101512;border-bottom:1px solid #34433a;font:600 14px "Segoe UI",Arial,sans-serif}
+.suite a{padding:8px 14px;color:#b0c0b6;text-decoration:none;border-radius:5px}
+.suite a:hover,.suite [aria-current]{color:#35d995;background:#203b2e}
+@media(max-width:650px){.suite{gap:1px;padding:3px 0;font-size:12px}.suite a{padding:8px 5px}}
