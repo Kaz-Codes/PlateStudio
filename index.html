@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plate Studio • Development preview</title><link rel="stylesheet" href="studio.css">
+<header><svg width="37" height="34" viewBox="0 0 40 34"><path fill="#35d995" d="M1 13L23 2v12L1 25Z"/><path fill="none" stroke="#35d995" d="M1 25l22-11 16 5-21 12Z"/></svg><strong>Plate Studio</strong><small>DEVELOPMENT PREVIEW</small><span class="fill"></span><button id="play">▶ &nbsp; Play tour</button><button class="primary" id="save">Export JSON ↓</button></header>
+<main><nav><small>WORKSPACE</small><div id="modes"></div>
+<section><small>COMPONENTS / 06</small><div id="list"></div></section>
+<button id="reset">↻ &nbsp; Reset sample</button></nav>
+<article><div class="toolbar"><b id="title"></b><span class="fill"></span><button id="dim">Dimensions</button><button id="minus">−</button><button id="fit">Fit</button><button id="plus">+</button></div>
+<div id="stage"><svg id="canvas" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700"></svg>
+<small id="stamp">PL-2026-001 &nbsp; / &nbsp; ILLUSTRATIVE DATA</small><div id="hint"></div></div>
+<footer><span id="status" role="status"></span><span class="fill"></span>mm &nbsp; / &nbsp; <span id="scale"></span></footer></article>
+<aside><small>PLATE PROPERTIES</small><h2>PL-2026-001</h2>
+<form id="form"><label>Material<select id="grade"><option>S355JR</option><option>S275JR</option><option>S235JR</option></select></label>
+<div id="fields"></div><button class="apply">Apply dimensions</button></form>
+<section id="info"></section><button id="turn">Rotate part 90°</button>
+<section><button id="svg">Save viewport SVG ↓</button></section></aside></main>
+<script src="model.js"></script><script src="studio.js"></script></html>
